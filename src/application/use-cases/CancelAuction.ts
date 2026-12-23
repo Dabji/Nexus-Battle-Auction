@@ -73,7 +73,7 @@ export class CancelAuction {
 
   async execute(command: CancelAuctionCommand): Promise<CancelAuctionResponse> {
     const existing = await this.cancellations.getByAuctionId(command.auctionId)
-    const replayed = existing !== null && existing.operationId === command.operationId
+    const replayed = existing?.operationId === command.operationId
     if (!replayed) {
       await this.commitCancellation(command)
     }
