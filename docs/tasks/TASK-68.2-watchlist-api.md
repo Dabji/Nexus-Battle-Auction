@@ -1,7 +1,7 @@
 # TASK 68.2 — Casos de uso y API de seguimiento
 
 Historia: HU-68 — Lista de seguimiento de subastas.<br>
-Referencia: `Refs Nexus-Battle-VI/Nexus-Battle-Management#53`.
+Referencia: `Refs Dabji/Nexus-Battle-Management#53`.
 
 ## Resultado funcional
 

@@ -1,7 +1,7 @@
 # TASK 68.3 — Eventos de cambios y recordatorios
 
 Historia: HU-68 — Lista de seguimiento de subastas.  
-Referencia: `Refs Nexus-Battle-VI/Nexus-Battle-Management#53`.
+Referencia: `Refs Dabji/Nexus-Battle-Management#53`.
 
 ## Resultado funcional
 
@@ -67,4 +67,4 @@ Todas las métricas superan RNF-16 (80 %).
 - `app.module.ts` para seleccionar adaptadores y registrar scheduler/casos de uso.
 
 Commit: `feat(auction): publish watchlist changes and closing reminders #TASK-68.3`.  
-PR: https://github.com/Nexus-Battle-VI/Nexus-Battle-Auction/pull/24
+PR: https://github.com/Dabji/Nexus-Battle-Auction/pull/24

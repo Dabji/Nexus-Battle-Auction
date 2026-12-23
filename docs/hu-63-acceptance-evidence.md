@@ -1,6 +1,6 @@
 # HU-63 — Evidencia de aceptación de pujas
 
-Referencia: [HU-63](https://github.com/Nexus-Battle-VI/Nexus-Battle-Management/issues/48) · [Task 63.7](https://github.com/Nexus-Battle-VI/Nexus-Battle-Management/issues/321)
+Referencia: [HU-63](https://github.com/Dabji/Nexus-Battle-Management/issues/48) · [Task 63.7](https://github.com/Dabji/Nexus-Battle-Management/issues/321)
 
 ## Matriz de trazabilidad
 
