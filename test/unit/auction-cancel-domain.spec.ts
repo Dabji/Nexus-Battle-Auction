@@ -3,7 +3,6 @@ import {
   AuctionClosingOutcome,
   AuctionStatus,
   CANCELLATION_WINDOW_MS,
-  type RehydrateAuctionInput,
 } from '../../src/domain/entities/Auction'
 import { AuctionRuleCode, AuctionRuleViolation } from '../../src/domain/errors/AuctionRuleViolation'
 
@@ -152,9 +151,7 @@ describe('Auction.cancel (HU-90)', () => {
       closingResult: null,
       cancelledAt: status === AuctionStatus.Active ? new Date() : cancelledAt,
     }
-    expect(() => Auction.rehydrate(input as unknown as RehydrateAuctionInput)).toThrow(
-      AuctionRuleViolation,
-    )
+    expect(() => Auction.rehydrate(input)).toThrow(AuctionRuleViolation)
   })
 
   it('rechaza rehidratar CANCELLED con un closingResult persistido', () => {
@@ -171,9 +168,7 @@ describe('Auction.cancel (HU-90)', () => {
         finalAmountCredits: null,
       },
     }
-    expect(() => Auction.rehydrate(input as unknown as RehydrateAuctionInput)).toThrow(
-      AuctionRuleViolation,
-    )
+    expect(() => Auction.rehydrate(input)).toThrow(AuctionRuleViolation)
   })
 
   // 10. cancelledAt usa exactamente el `now` recibido (ClockPort), nunca el

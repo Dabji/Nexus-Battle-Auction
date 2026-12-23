@@ -95,7 +95,7 @@ export class EarlyClosureNotificationService {
     const notified: BidderNotificationOutcome[] = []
 
     for (const [bidderId, bid] of losingBidders) {
-      const isStillLeading = leadingBid !== null && leadingBid.id === bid.id
+      const isStillLeading = leadingBid?.id === bid.id
 
       let creditOperationId: string | null = null
       let creditReservationId: string | null = null
