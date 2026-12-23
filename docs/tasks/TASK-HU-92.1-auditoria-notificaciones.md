@@ -2,8 +2,8 @@
 
 ## Trazabilidad
 
-- Task: Nexus-Battle-VI/Nexus-Battle-Management#549.
-- Historia: Nexus-Battle-VI/Nexus-Battle-Management#524.
+- Task: Dabji/Nexus-Battle-Management#549.
+- Historia: Dabji/Nexus-Battle-Management#524.
 - Épica: EPIC-07 — Subasta.
 - Fuente funcional: sección 7.7.8.
 - Fecha: 2026-10-03.

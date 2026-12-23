@@ -1,7 +1,7 @@
 # TASK 68.1 — Modelo y persistencia de seguimiento
 
 - Historia: HU-68, lista de seguimiento de subastas.
-- Trazabilidad: Refs Nexus-Battle-VI/Nexus-Battle-Management#53.
+- Trazabilidad: Refs Dabji/Nexus-Battle-Management#53.
 - Fecha de validación local: 2026-09-21.
 - Base: `8bb83a3`, rama existente `feature/TASK-68-1-watchlist-model`, alineada con `develop` al iniciar.
 - Estado: implementación y validación local terminadas; pendiente revisión/CI del PR. No cierra HU-68 ni acredita despliegue productivo.
@@ -123,7 +123,7 @@ feat(auction): [HU-68.1] persistir seguimiento unico por jugador y subasta
 docs(auction): [HU-68.1] registrar decisiones y evidencia TDD
 ```
 
-Referencia para el cuerpo: `Refs Nexus-Battle-VI/Nexus-Battle-Management#53`. No se conoce un número de issue independiente para TASK 68.1; no se inventa `Closes` ni se cierra la HU padre.
+Referencia para el cuerpo: `Refs Dabji/Nexus-Battle-Management#53`. No se conoce un número de issue independiente para TASK 68.1; no se inventa `Closes` ni se cierra la HU padre.
 
 ### Descripción preparada para PR hacia develop
 
