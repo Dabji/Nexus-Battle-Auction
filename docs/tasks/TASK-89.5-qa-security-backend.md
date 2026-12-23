@@ -61,4 +61,4 @@ Jest también informa que un worker de la suite completa debe cerrarse de forma 
 
 Commit propuesto: `test(auction): validate HU-89 personal activity security`
 
-Trazabilidad: `Refs Nexus-Battle-VI/Nexus-Battle-Management#520` y `Closes Nexus-Battle-VI/Nexus-Battle-Management#548`.
+Trazabilidad: `Refs Dabji/Nexus-Battle-Management#520` y `Closes Dabji/Nexus-Battle-Management#548`.

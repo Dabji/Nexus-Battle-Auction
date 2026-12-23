@@ -30,7 +30,7 @@ La construcción y las pruebas de arranque de la imagen se verifican en GitHub A
 
 Commit: `fix(auction): restore watchlist composition and migrations #TASK-68.1`.
 
-Refs Nexus-Battle-VI/Nexus-Battle-Management#53.
+Refs Dabji/Nexus-Battle-Management#53.
 
 ## Validacion tras actualizar develop
 
