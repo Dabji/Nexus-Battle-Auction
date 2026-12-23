@@ -1,7 +1,7 @@
 # TASK-34.1 — Contrato de eventos realtime de Subasta (EN-034)
 
 **Estado:** BORRADOR para revisión del equipo. Nada de lo descrito aquí está implementado.
-**Base arquitectónica:** [ADR-020](https://github.com/Nexus-Battle-VI/Nexus-Battle-Infrastructure/blob/develop/docs/adr/ADR-020-realtime-combat.md) (aceptado), que ya fija el transporte y la autenticación de tiempo real en Nexus y prevé este caso: «si una Historia de Usuario exige empuje en tiempo real para pujas, se reutiliza este mismo esquema con un ADR que lo extienda».
+**Base arquitectónica:** [ADR-020](https://github.com/Dabji/Nexus-Battle-Infrastructure/blob/develop/docs/adr/ADR-020-realtime-combat.md) (aceptado), que ya fija el transporte y la autenticación de tiempo real en Nexus y prevé este caso: «si una Historia de Usuario exige empuje en tiempo real para pujas, se reutiliza este mismo esquema con un ADR que lo extienda».
 **Enabler:** EN-034 — Actualización en tiempo real y sincronización de Subasta (Management #523).
 **Cubre:** CA-01 a CA-06 del Enabler, a nivel de contrato. La implementación va en TASK-34.2 en adelante.
 
@@ -31,7 +31,7 @@ Se **reutiliza ADR-020** en lugar de abrir un segundo mecanismo realtime en la p
 
 **Qué se reutiliza y qué no de ADR-020:** el transporte, el ticket y el latido (25 s). No se reutiliza la parte de _comandos_: aquí el canal es de **solo lectura**; pujar, comprar y cancelar siguen siendo HTTP transaccional. El cliente puede enviar únicamente `auth`, `subscribe` y `unsubscribe`.
 
-**Obligación formal:** ADR-020 pide un ADR que extienda el esquema a Auction. Está redactado como ADR-024 (`Proposed`) en [Nexus-Battle-Infrastructure#208](https://github.com/Nexus-Battle-VI/Nexus-Battle-Infrastructure/pull/208) (ver §8, seguimiento S-1). Este contrato es independiente del transporte, así que no se bloquea por ello.
+**Obligación formal:** ADR-020 pide un ADR que extienda el esquema a Auction. Está redactado como ADR-024 (`Proposed`) en [Nexus-Battle-Infrastructure#208](https://github.com/Dabji/Nexus-Battle-Infrastructure/pull/208) (ver §8, seguimiento S-1). Este contrato es independiente del transporte, así que no se bloquea por ello.
 
 ## 3. Mensaje
 
