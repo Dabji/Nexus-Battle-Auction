@@ -119,7 +119,7 @@ describe('Dominio de publicacion oficial HU-66', () => {
     expectRule(AuctionRuleCode.InvalidOfficialMark, () =>
       OfficialAuction.publish({
         ...validInput(),
-        mark: 'FEATURED' as OfficialAuctionMark,
+        mark: 'FEATURED' as unknown as OfficialAuctionMark,
       }),
     )
   })

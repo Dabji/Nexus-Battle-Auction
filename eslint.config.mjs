@@ -32,10 +32,22 @@ export default defineConfig([
         { prefer: 'type-imports', fixStyle: 'separate-type-imports' },
       ],
       'no-console': 'error',
+      // Las clases DTO se usan como forma de los datos y se devuelven objetos literales
+      // compatibles; exigir instancias creadas con 'new' no aporta nada aqui.
+      '@typescript-eslint/no-unsafe-class-instance-assignment': 'off',
+      // `void parametro` marca a proposito lo que un puerto exige y el adaptador no usa.
+      '@typescript-eslint/no-meaningless-void-operator': 'off',
       // Los decoradores de Nest y class-validator introducen efectos que las
       // reglas de tipos no pueden modelar; se acotan a las capas exteriores.
       '@typescript-eslint/no-extraneous-class': ['error', { allowWithDecorator: true }],
     },
+  },
+
+  // Los estados se guardan como texto con CHECK en PostgreSQL; al leer la fila se
+  // recupera el enum del dominio.
+  {
+    files: ['src/adapters/outbound/persistence/**/*.ts'],
+    rules: { '@typescript-eslint/no-unsafe-enum-assignment': 'off' },
   },
 
   // El dominio no puede depender de NestJS, SDK, ORM, HTTP ni drivers de base de datos.
